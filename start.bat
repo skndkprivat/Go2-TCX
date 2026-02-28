@@ -1,0 +1,3 @@
+@echo off
+echo Starter TCX Interpolator GUI...
+call npm start
